@@ -1,0 +1,19 @@
+/* Light theme
+ */
+--background-light: #FFFCF7;                            /* 4 */
+--on-background-light: #201A18;                         /* 3 */
+--surface-light: #FFF8F6;                               /* 5 */
+--surface-container-low-light: #FEF1EC;                     /* 6 */
+--surface-container-highest-light: #EDE0DB;                 /* 7 */
+--on-surface-light: #201A18;                            /* 3 */
+--on-surface-variant-light: #52443D;                    /* 8 */
+--primary-light: #9D4300;                               /* 9 */
+--on-primary-light: #FFFFFF;                            /* 2 */
+--primary-container-light: #99E2B4;                     /* 1 */
+--on-primary-container-light: #14746F;                      /* 10  */
+--secondary-container-light: #99E2B4;                 /*  1 */
+--on-secondary-container-light: #248277;                11
+--outline-light: #85736B;                               12
+--outline-variant-light: #D7C2B9;                       13
+--inverse-surface-light: #362F2C;                       14
+--inverse-on-surface-light: #FBEEE9;                    15
