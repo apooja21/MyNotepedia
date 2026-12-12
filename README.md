@@ -1,4 +1,4 @@
-# OwnNotes
+#My Notepedia
 
 ![Status](https://img.shields.io/badge/status-in%20development-orange)
 ![Next.js](https://img.shields.io/badge/Next.js-black?logo=nextdotjs)
