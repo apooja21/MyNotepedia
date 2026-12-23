@@ -1,0 +1,94 @@
+.card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.8rem;
+}
+
+.cover {
+	position: relative;
+	aspect-ratio: 3 / 4;
+	border-radius: 4px 12px 12px 4px;
+	padding: 1.25rem 1rem 1rem 1.7rem;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	color: var(--paper);
+	box-shadow: 0 10px 22px rgba(20, 20, 31, 0.22);
+	overflow: hidden;
+	transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover .cover {
+	transform: translateY(-3px);
+	box-shadow: 0 16px 28px rgba(20, 20, 31, 0.28);
+}
+
+/* The notebook's spine */
+.cover::before {
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	bottom: 0;
+	width: 14px;
+	background: rgba(0, 0, 0, 0.2);
+}
+
+.coverTitle {
+	font-family: 'Fraunces', serif;
+	font-weight: 500;
+	font-size: 1.3rem;
+	line-height: 1.2;
+	margin: 0;
+	overflow-wrap: anywhere;
+}
+
+.coverMeta {
+	font-size: 0.78rem;
+	opacity: 0.85;
+}
+
+.footer {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+
+.updated {
+	font-size: 0.8rem;
+	color: var(--text-muted);
+}
+
+.actions {
+	display: flex;
+	gap: 0.15rem;
+}
+
+.actionBtn {
+	background: transparent;
+	border: none;
+	padding: 0.3rem 0.5rem;
+	border-radius: 6px;
+	font-size: 0.8rem;
+	font-weight: 600;
+	color: var(--text-dark);
+	cursor: pointer;
+}
+
+.actionBtn:hover {
+	background: var(--paper-dim);
+}
+
+.danger {
+	color: var(--danger);
+}
+
+.actionBtn:focus-visible {
+	outline: 2px solid var(--accent);
+}
+
+.cover:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 3px;
+}

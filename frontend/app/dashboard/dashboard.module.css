@@ -1,0 +1,137 @@
+.wrap {
+	min-height: 100vh;
+	background: var(--paper);
+	padding: 3rem 4rem;
+}
+
+.loading {
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: var(--paper);
+	color: var(--text-muted);
+	font-size: 0.95rem;
+}
+
+.header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	border-bottom: 1px solid var(--paper-dim);
+	padding-bottom: 1.5rem;
+}
+
+.eyebrow {
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--accent);
+}
+
+.title {
+	font-family: 'Fraunces', serif;
+	font-weight: 500;
+	font-size: 2rem;
+	margin: 0.3rem 0 0;
+	color: var(--text-dark);
+}
+
+.headerActions {
+	display: flex;
+	gap: 0.6rem;
+}
+
+.primaryBtn {
+	background: var(--accent);
+	color: var(--paper);
+	border: none;
+	border-radius: 8px;
+	padding: 0.65rem 1.1rem;
+	font-size: 0.9rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.15s ease;
+}
+
+.primaryBtn:hover {
+	background: var(--accent-hover);
+}
+
+.logoutBtn {
+	background: transparent;
+	border: 1.5px solid var(--ink-900);
+	color: var(--ink-900);
+	padding: 0.6rem 1.1rem;
+	border-radius: 8px;
+	font-size: 0.9rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background 0.15s ease, color 0.15s ease;
+}
+
+.logoutBtn:hover {
+	background: var(--ink-900);
+	color: var(--paper);
+}
+
+.primaryBtn:focus-visible,
+.logoutBtn:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 2px;
+}
+
+.error {
+	margin-top: 1.5rem;
+	background: rgba(192, 57, 43, 0.08);
+	border: 1px solid rgba(192, 57, 43, 0.25);
+	color: var(--danger);
+	font-size: 0.9rem;
+	padding: 0.7rem 0.9rem;
+	border-radius: 8px;
+}
+
+.status {
+	margin-top: 3rem;
+	color: var(--text-muted);
+	font-size: 0.95rem;
+}
+
+.grid {
+	margin-top: 2.5rem;
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+	gap: 2.25rem 1.75rem;
+}
+
+.empty {
+	margin-top: 4rem;
+	max-width: 34ch;
+}
+
+.emptyTitle {
+	font-family: 'Fraunces', serif;
+	font-weight: 500;
+	font-size: 1.6rem;
+	margin: 0 0 0.5rem;
+	color: var(--text-dark);
+}
+
+.emptyText {
+	color: var(--text-muted);
+	line-height: 1.5;
+	margin: 0 0 1.5rem;
+}
+
+@media (max-width: 640px) {
+	.wrap {
+		padding: 2rem 1.25rem;
+	}
+
+	.header {
+		flex-direction: column;
+		align-items: flex-start;
+	}
+}

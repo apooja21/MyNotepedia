@@ -1,0 +1,107 @@
+.item {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 0.6rem;
+}
+
+.sheet {
+	position: relative;
+	aspect-ratio: 3 / 4;
+	background-color: #fbfaf7;
+	border: 1px solid var(--paper-dim);
+	border-radius: 4px;
+	box-shadow: 0 6px 16px rgba(20, 20, 31, 0.16);
+	overflow: hidden;
+	display: block;
+}
+
+.bgBlank {
+	background-image: none;
+}
+
+.bgLined {
+	background-image: repeating-linear-gradient(
+		to bottom,
+		transparent 0,
+		transparent 17px,
+		rgba(55, 48, 224, 0.2) 17px,
+		rgba(55, 48, 224, 0.2) 18px
+	);
+	background-position: 0 24px;
+}
+
+.bgGrid {
+	background-image: linear-gradient(
+			rgba(55, 48, 224, 0.14) 1px,
+			transparent 1px
+		),
+		linear-gradient(90deg, rgba(55, 48, 224, 0.14) 1px, transparent 1px);
+	background-size: 18px 18px;
+}
+
+.bgDotted {
+	background-image: radial-gradient(
+		rgba(35, 35, 58, 0.35) 1.2px,
+		transparent 1.2px
+	);
+	background-size: 18px 18px;
+	background-position: 9px 9px;
+}
+
+.number {
+	position: absolute;
+	right: 0.6rem;
+	bottom: 0.5rem;
+	font-size: 0.72rem;
+	font-weight: 600;
+	color: var(--text-muted);
+}
+
+.controls {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+
+.moveGroup {
+	display: flex;
+	gap: 0.15rem;
+}
+
+.iconBtn {
+	background: transparent;
+	border: none;
+	padding: 0.3rem 0.5rem;
+	border-radius: 6px;
+	font-size: 0.8rem;
+	font-weight: 600;
+	color: var(--text-dark);
+	cursor: pointer;
+}
+
+.iconBtn:hover:not(:disabled) {
+	background: var(--paper-dim);
+}
+
+.iconBtn:disabled {
+	opacity: 0.35;
+	cursor: not-allowed;
+}
+
+.iconBtn:focus-visible {
+	outline: 2px solid var(--accent);
+}
+
+.danger {
+	color: var(--danger);
+}
+
+.sheet:hover {
+	box-shadow: 0 10px 22px rgba(20, 20, 31, 0.24);
+}
+
+.sheet:focus-visible {
+	outline: 2px solid var(--accent);
+	outline-offset: 3px;
+}

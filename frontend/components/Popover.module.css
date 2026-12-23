@@ -1,0 +1,131 @@
+.wrap {
+  position: relative;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 2.2rem;
+  padding: 0.4rem 0.5rem;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.trigger:hover,
+.triggerOpen {
+  background: var(--paper-dim);
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 20;
+  padding: 0.6rem;
+  background: #fff;
+  border: 1px solid var(--paper-dim);
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(20, 20, 31, 0.2);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.tab {
+  background: transparent;
+  border: none;
+  padding: 0.25rem 0.55rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.tab:hover {
+  background: var(--paper-dim);
+}
+
+.tabActive {
+  background: var(--ink-900);
+  color: var(--paper);
+}
+
+.tabActive:hover {
+  background: var(--ink-900);
+}
+
+.grid {
+  width: 288px;
+  max-height: 210px;
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 2px;
+}
+
+.cell {
+  background: transparent;
+  border: none;
+  padding: 0.3rem 0;
+  border-radius: 6px;
+  font-size: 1.15rem;
+  line-height: 1.2;
+  color: var(--text-dark);
+  cursor: pointer;
+}
+
+.cell:hover {
+  background: var(--paper-dim);
+}
+
+.tab:focus-visible,
+.cell:focus-visible,
+.option:focus-visible {
+  outline: 2px solid var(--accent);
+}
+
+.list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  min-width: 230px;
+}
+
+.option {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.5rem 0.6rem;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  color: var(--text-dark);
+  text-align: left;
+  cursor: pointer;
+}
+
+.option:hover {
+  background: var(--paper-dim);
+}
+
+.optionHint {
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}

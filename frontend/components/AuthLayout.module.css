@@ -1,0 +1,166 @@
+.shell {
+	display: grid;
+	grid-template-columns: 1.05fr 1fr;
+	min-height: 100vh;
+}
+
+/* ---------- Left: brand pane ---------- */
+
+.brandPane {
+	position: relative;
+	background: var(--ink-900);
+	overflow: hidden;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	padding: 4rem 4rem 3rem;
+}
+
+.dotGrid {
+	position: absolute;
+	inset: 0;
+	background-image: radial-gradient(
+		rgba(239, 238, 232, 0.1) 1.4px,
+		transparent 1.4px
+	);
+	background-size: 22px 22px;
+	mask-image: radial-gradient(ellipse at 30% 20%, black 0%, transparent 75%);
+}
+
+.brandContent {
+	position: relative;
+	z-index: 1;
+	max-width: 30ch;
+}
+
+.wordmark {
+	font-family: 'Fraunces', serif;
+	font-weight: 600;
+	font-size: 2rem;
+	color: var(--paper);
+	letter-spacing: -0.01em;
+}
+
+.tagline {
+	margin-top: 1.25rem;
+	color: rgba(239, 238, 232, 0.7);
+	font-size: 1.05rem;
+	line-height: 1.6;
+}
+
+/* Fanned page stack: the signature element */
+.pageStack {
+	position: relative;
+	z-index: 1;
+	width: 220px;
+	height: 150px;
+	align-self: flex-start;
+	margin-top: 2rem;
+}
+
+.page {
+	position: absolute;
+	bottom: 0;
+	left: 0;
+	width: 170px;
+	height: 130px;
+	background: var(--paper);
+	border-radius: 4px 10px 10px 4px;
+	box-shadow: 0 12px 24px rgba(0, 0, 0, 0.35);
+	transform-origin: bottom left;
+}
+
+.page1 {
+	transform: rotate(-10deg);
+	background: var(--paper-dim);
+}
+
+.page2 {
+	transform: rotate(-3deg);
+	background: var(--paper);
+}
+
+.page3 {
+	transform: rotate(5deg);
+	background: #f7f6f2;
+}
+
+.page3::before {
+	content: '';
+	position: absolute;
+	top: 22px;
+	left: 20px;
+	right: 20px;
+	height: 2px;
+	background: var(--accent);
+	opacity: 0.5;
+	box-shadow: 0 14px 0 rgba(35, 35, 58, 0.18), 0 28px 0 rgba(35, 35, 58, 0.18),
+		0 42px 0 rgba(35, 35, 58, 0.12);
+}
+
+.ribbon {
+	position: absolute;
+	top: -18px;
+	left: 46px;
+	width: 12px;
+	height: 60px;
+	background: var(--highlight);
+	clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+	transform: rotate(5deg);
+}
+
+/* ---------- Right: form pane ---------- */
+
+.formPane {
+	background: var(--paper);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 3rem 2rem;
+}
+
+.formCard {
+	width: 100%;
+	max-width: 380px;
+}
+
+.eyebrow {
+	display: inline-block;
+	font-size: 0.75rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--accent);
+	margin-bottom: 0.75rem;
+}
+
+.title {
+	font-family: 'Fraunces', serif;
+	font-weight: 500;
+	font-size: 2rem;
+	color: var(--text-dark);
+	margin: 0 0 0.5rem;
+	letter-spacing: -0.01em;
+}
+
+.subtitle {
+	color: var(--text-muted);
+	font-size: 0.95rem;
+	margin: 0 0 2rem;
+	line-height: 1.5;
+}
+
+@media (max-width: 860px) {
+	.shell {
+		grid-template-columns: 1fr;
+	}
+
+	.brandPane {
+		padding: 2.5rem 1.75rem;
+		min-height: 260px;
+	}
+
+	.pageStack {
+		display: none;
+	}
+}

@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+**/node_modules/
+# Environment files with secrets (never commit these)
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Build output
+backend/dist/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+frontend/next-env.d.ts
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test and coverage output
+coverage/
+
+# Editors (keeps the shared VS Code settings from earlier, ignores the rest)
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+.cache/
